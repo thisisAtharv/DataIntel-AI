@@ -1,6 +1,6 @@
 # 🧠 DataIntel AI – Conversational Data Intelligence Platform
 
-> 🏆 **Built at APSIT Hackathon 2026**
+>  **DataWeb Hackathon**
 
 **DataIntel AI** is a full-stack conversational platform that lets users query any CSV dataset using plain English. It uses a **Text-to-SQL architecture** powered by **Google Gemini 2.5 Flash** to convert natural language questions into SQL, execute them on a temporary **SQLite database**, and return verified, hallucination-free insights with **auto-generated visualizations**.
 
@@ -174,10 +174,3 @@ DataIntel-AI/
 * 📱 **Mobile Responsiveness:** Optimized UI for tablets and smartphones.
 
 ---
-
-## 📝 License
-This project is licensed under the MIT License.
-
----
-
-<p align="center">Built with ❤️ by the DataWeb Team at APSIT</p>
