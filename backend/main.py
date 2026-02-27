@@ -20,8 +20,9 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# ── Gemini API Key ─────────────────────────────────────────
-os.environ["GOOGLE_API_KEY"] = "AIzaSyA6kukvVOplOGw1F27k3p9CdWCeezakjE8"
+from dotenv import load_dotenv
+load_dotenv()
+# GOOGLE_API_KEY is loaded from backend/.env
 
 
 # ── Helper: Extract SQLite Schema ──────────────────────────

@@ -10,6 +10,7 @@ temp_data.*
 
 # Environment
 .env
+*.env
 *.egg-info/
 
 # Build
