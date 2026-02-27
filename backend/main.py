@@ -82,7 +82,7 @@ def generate_final_response(user_query, sql_query, query_results, col_names):
     prompt = f"""Return ONLY a valid JSON object (no markdown, no code blocks):
 
 {{
-  "answer": "natural language explanation with bullet points and specific numbers",
+  "answer": "plain text explanation with specific numbers. Use dashes (-) for bullet points. Do NOT use markdown formatting like **, *, `, or #.",
   "explanation": "1-sentence technical explanation of the SQL",
   "chart_data": {{
     "chart_type": "bar or line or pie",
